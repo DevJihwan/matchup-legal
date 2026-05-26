@@ -5,19 +5,18 @@ description: Privacy Policy and Terms of Service for the MatchUp iOS app.
 
 # MatchUp · Legal
 
-The MatchUp app (com.matchup.app) — a 2026 FIFA World Cup prediction game
-for iOS — is governed by the documents below. Please review them before
-using the app.
+The MatchUp app — a football match-prediction game for iOS — is governed by
+the documents below. Please review them before using the app.
 
 ## Documents
 
 - [Privacy Policy](privacy.html)
 - [Terms of Service](terms.html)
+- [Support](support.html)
 
 ## Contact
 
-- Privacy questions: <privacy@matchup.app>
-- Support: <support@matchup.app>
+- Support & privacy questions: <jihwan114@hanmail.net>
 
 ---
 
